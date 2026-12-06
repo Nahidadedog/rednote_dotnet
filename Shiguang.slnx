@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Shiguang.Api/Shiguang.Api.csproj" />
+    <Project Path="src/Shiguang.Core/Shiguang.Core.csproj" />
+  </Folder>
+</Solution>

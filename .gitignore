@@ -1,0 +1,25 @@
+# 构建产物
+bin/
+obj/
+dist/
+
+# 前端依赖
+node_modules/
+
+# 日志
+*.log
+
+# 运行时数据（上传的图片、日志目录）
+src/Shiguang.Api/data/
+
+# 本地开发配置（含本机数据库凭据）
+src/Shiguang.Api/appsettings.Development.json
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db
